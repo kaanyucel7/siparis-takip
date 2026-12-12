@@ -1,6 +1,6 @@
 // Sipariş Takip service worker: uygulama ekranını telefonda saklar, böylece hızlı ve internetsiz de açılır.
 // Uygulamayı güncellediğinizde bu numarayı bir artırın (v2, v3...), telefonlar yeni sürümü alır.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `shell-${VERSION}`;
 const SHELL_FILES = ['./', './index.html', './manifest.json', './upload-a94399712a141781.png', './upload-5137a558b94bd9b3.png',
   './upload-ea6265d92e0eb014.png', './upload-f427211dbd429ecf.png', './upload-9c4c2275d125f07a.png'];
