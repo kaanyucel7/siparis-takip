@@ -1,0 +1,17 @@
+{
+  "name": "Sipariş Takip",
+  "short_name": "Sipariş Takip",
+  "description": "Choccollia sipariş ve teslimat takibi",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f1ec",
+  "theme_color": "#5b3a29",
+  "icons": [
+    { "src": "upload-ea6265d92e0eb014.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "upload-f427211dbd429ecf.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "upload-5137a558b94bd9b3.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
